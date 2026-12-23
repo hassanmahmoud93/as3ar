@@ -198,8 +198,8 @@ html, body {
   border: 0; background: #f1f5f9; color: var(--ink);
   width: 34px; height: 34px; border-radius: 50%; font-size: 20px; line-height: 1; cursor: pointer;
 }
-.sheet h3 { margin: 0 0 4px; font-size: 17px; }
-.sheet .sub { color: var(--muted); font-size: 12.5px; margin: 0 0 14px; }
+.sheet h3 { margin: 0 0 4px; font-size: 17px; padding-inline-start: 42px; padding-inline-end: 8px; }
+.sheet .sub { color: var(--muted); font-size: 12.5px; margin: 0 0 14px; padding-inline-start: 8px; }
 .sheet h4 { margin: 16px 0 8px; font-size: 14px; }
 .sheet .mchips { display: flex; flex-wrap: wrap; gap: 7px; }
 .sheet .mchips span { background: #f1f5f9; border-radius: 999px; padding: 5px 11px; font-size: 12.5px; }
