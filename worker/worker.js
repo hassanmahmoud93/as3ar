@@ -646,6 +646,7 @@ export default {
 
 
 
+
     if (url.pathname === '/payments') {
       return json({ stores: STORES, payments: PAYMENTS });
     }
