@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0f766e" />
+<title>أرخص سعر — مقارنة أسعار المتاجر المصرية</title>
+<meta name="description" content="اكتب اسم منتج وشوف سعره في أكبر المتاجر المصرية مرتب بالسعر، مع لينك المنتج وطرق الدفع والتقسيط." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial'%3E%E2%82%AC%3C/text%3E%3C/svg%3E" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">ج.م</div>
+      <div>
+        <h1>أرخص سعر</h1>
+        <p class="tag">مقارنة أسعار المتاجر المصرية</p>
+      </div>
+    </div>
+    <form id="searchForm" class="search" autocomplete="off">
+      <input id="q" name="q" type="search" inputmode="search" enterkeyhint="search"
+             placeholder="اكتب اسم المنتج… مثال: ايفون 16، غسالة كاندي 8 كجم" aria-label="اسم المنتج" />
+      <button type="submit" aria-label="ابحث">ابحث</button>
+    </form>
+    <div id="storeStatus" class="status" aria-live="polite"></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section id="intro" class="intro">
+    <h2>اكتب اسم المنتج وشوف أرخص سعر</h2>
+    <p>بندوّر لايف في المتاجر اللي بتسمح بالقراءة، ونعرض السعر واللينك وطرق الدفع والتقسيط اللي المتجر ناشرها بنفسه.</p>
+    <div class="examples" id="examples">
+      <button type="button" data-q="ايفون 16">ايفون 16</button>
+      <button type="button" data-q="غسالة كاندي 8 كجم">غسالة كاندي 8 كجم</button>
+      <button type="button" data-q="تلفزيون سامسونج 55">تلفزيون سامسونج 55</button>
+      <button type="button" data-q="ديب فريزر توشيبا">ديب فريزر توشيبا</button>
+      <button type="button" data-q="بوتاجاز يونيفرسال">بوتاجاز يونيفرسال</button>
+    </div>
+  </section>
+
+  <section id="cheapest" class="cheapest" hidden></section>
+
+  <section id="toolbar" class="toolbar" hidden>
+    <div class="toolbar-row">
+      <label class="sort">
+        <span>ترتيب:</span>
+        <select id="sort">
+          <option value="price">الأرخص أولًا</option>
+          <option value="priceDesc">الأغلى أولًا</option>
+          <option value="rel">الأقرب للبحث</option>
+        </select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="inStockOnly" />
+        <span>المتوفر بس</span>
+      </label>
+    </div>
+    <div id="storeFilter" class="chips"></div>
+    <p id="resultMeta" class="meta"></p>
+  </section>
+
+  <section id="results" class="results" aria-live="polite"></section>
+  <section id="empty" class="empty" hidden></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>الأسعار بتتقرأ لحظة البحث من صفحات المتاجر نفسها، وبتتغير في أي وقت. التطبيق مش بيع ولا بيدفع، وبيوديك لصفحة المنتج عند المتجر.</p>
+    <p class="tiny">المتاجر المدعومة: <span id="storeListFoot"></span></p>
+  </div>
+</footer>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-backdrop" data-close="1"></div>
+  <div class="sheet-body" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <button class="sheet-close" data-close="1" aria-label="إغلاق">×</button>
+    <div id="sheetContent"></div>
+  </div>
+</div>
+
+<script>window.AS3AR_API = 'https://as3ar-api.aboalih858.workers.dev';</script>
+<script src="app.js"></script>
+</body>
+</html>

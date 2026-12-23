@@ -1,0 +1,18 @@
+{
+  "name": "أرخص سعر — مقارنة أسعار المتاجر المصرية",
+  "short_name": "أرخص سعر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%230f766e'/%3E%3Ctext x='256' y='330' font-size='220' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%D8%AC.%D9%85%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
